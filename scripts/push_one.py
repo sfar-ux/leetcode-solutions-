@@ -67,33 +67,72 @@ def solution_filename(item: dict) -> str:
 
 def render_readme(pushed: list[dict], remaining_count: int) -> str:
     counts = {"Easy": 0, "Medium": 0, "Hard": 0}
+    lang_counts: dict[str, int] = {}
+    topic_counts: dict[str, int] = {}
+
     for item in pushed:
         diff = item.get("difficulty", "Unknown")
         if diff in counts:
             counts[diff] += 1
+        lang = item.get("lang", "unknown")
+        lang_counts[lang] = lang_counts.get(lang, 0) + 1
+        for t in item.get("topicTags", []):
+            name = t["name"] if isinstance(t, dict) else str(t)
+            topic_counts[name] = topic_counts.get(name, 0) + 1
+
+    total_pushed = len(pushed)
+    total_all = total_pushed + remaining_count
+    diff_badges = {
+        "Easy": "🟢 Easy",
+        "Medium": "🟡 Medium",
+        "Hard": "🔴 Hard",
+    }
+
+    top_langs = ", ".join(
+        f"`{k}` ({v})" for k, v in sorted(lang_counts.items(), key=lambda kv: -kv[1])
+    ) or "`-`"
+    top_topics = ", ".join(
+        f"`{k}` ({v})"
+        for k, v in sorted(topic_counts.items(), key=lambda kv: (-kv[1], kv[0]))[:8]
+    ) or "`-`"
 
     lines = [
-        "# LeetCode Solutions",
+        "<div align=\"center\">",
         "",
-        "A collection of my solved LeetCode problems, automatically synced daily.",
+        "# 🚀 LeetCode Solutions & Interview Prep",
         "",
-        "## Progress",
+        "**Clean, well-structured LeetCode solutions in Python, C++, and more — synced daily at 10:00 PM.**",
         "",
-        f"- **Total Pushed:** {len(pushed)}",
-        f"- **Easy:** {counts['Easy']} | **Medium:** {counts['Medium']} | **Hard:** {counts['Hard']}",
+        f"![Solved](https://img.shields.io/badge/LeetCode%20Pushed-{total_pushed}-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)",
+        f"![Easy](https://img.shields.io/badge/Easy-{counts['Easy']}-00B8A3?style=for-the-badge)",
+        f"![Medium](https://img.shields.io/badge/Medium-{counts['Medium']}-FFC01E?style=for-the-badge)",
+        f"![Hard](https://img.shields.io/badge/Hard-{counts['Hard']}-FF375F?style=for-the-badge)",
+        "![Daily Sync](https://img.shields.io/badge/Daily%20Sync-10%3A00%20PM-blue?style=for-the-badge&logo=github)",
+        "",
+        "[Solutions Table](#-solutions) • [Progress](#-progress-dashboard) • [Topics](#-top-topics) • [Repo Structure](#-repository-structure)",
+        "",
+        "</div>",
+        "",
+        "---",
+        "",
+        "## 📊 Progress Dashboard",
+        "",
+        "| Metric | Value |",
+        "|---|---|",
+        f"| **Problems Pushed** | **{total_pushed}** / {total_all} |",
+        f"| **Difficulty Breakdown** | 🟢 Easy: **{counts['Easy']}** &nbsp;•&nbsp; 🟡 Medium: **{counts['Medium']}** &nbsp;•&nbsp; 🔴 Hard: **{counts['Hard']}** |",
+        f"| **Languages** | {top_langs} |",
+        f"| **Queue Remaining** | {remaining_count} solved problem(s) scheduled (1/day) |",
+        "",
+        "## 🏷️ Top Topics",
+        "",
+        top_topics,
+        "",
+        "## 🧩 Solutions",
+        "",
+        "| # | Problem | Difficulty | Topics | Language | Solution |",
+        "|---:|---|---|---|---|---|",
     ]
-    if remaining_count > 0:
-        lines.append(f"- **Queued:** {remaining_count} more solved problem(s) scheduled")
-
-    lines.extend(
-        [
-            "",
-            "## Solutions",
-            "",
-            "| # | Title | Difficulty | Topics | Language | Solution |",
-            "|---:|---|---|---|---|---|",
-        ]
-    )
 
     sorted_items = sorted(
         pushed,
@@ -110,16 +149,37 @@ def render_readme(pushed: list[dict], remaining_count: int) -> str:
         title = item.get("title", item["titleSlug"])
         slug = item["titleSlug"]
         url = f"https://leetcode.com/problems/{slug}/"
-        diff = item.get("difficulty", "-")
+        diff = diff_badges.get(item.get("difficulty", ""), item.get("difficulty", "-"))
         raw_tags = item.get("topicTags", [])[:3]
-        topics = ", ".join((t["name"] if isinstance(t, dict) else str(t)) for t in raw_tags) or "-"
+        topics = ", ".join(
+            f"`{t['name'] if isinstance(t, dict) else str(t)}`" for t in raw_tags
+        ) or "-"
         lang = item.get("lang", "-")
         fname = solution_filename(item)
         lines.append(
-            f"| {qid} | [{title}]({url}) | {diff} | {topics} | {lang} | [{fname}](solutions/{fname}) |"
+            f"| {qid} | [{title}]({url}) | {diff} | {topics} | `{lang}` | [{fname}](solutions/{fname}) |"
         )
 
-    lines.append("")
+    lines.extend(
+        [
+            "",
+            "---",
+            "",
+            "## 📁 Repository Structure",
+            "",
+            "```text",
+            "leetcode-solutions-/",
+            "├── solutions/          # Accepted LeetCode solutions (e.g. 0001-two-sum.py)",
+            "├── scripts/            # Daily sync & README generator",
+            "└── README.md           # Auto-updated solutions index",
+            "```",
+            "",
+            "## ⭐ Support",
+            "",
+            "If you find these LeetCode solutions helpful for coding interviews or DSA practice, consider giving this repository a **star**!",
+            "",
+        ]
+    )
     return "\n".join(lines)
 
 
