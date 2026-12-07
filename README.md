@@ -4,8 +4,8 @@
 
 **Clean, well-structured LeetCode solutions in Python, C++, and more — synced daily at 10:00 PM.**
 
-![Solved](https://img.shields.io/badge/LeetCode%20Pushed-4-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Easy](https://img.shields.io/badge/Easy-1-00B8A3?style=for-the-badge)
+![Solved](https://img.shields.io/badge/LeetCode%20Pushed-5-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
+![Easy](https://img.shields.io/badge/Easy-2-00B8A3?style=for-the-badge)
 ![Medium](https://img.shields.io/badge/Medium-2-FFC01E?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-1-FF375F?style=for-the-badge)
 ![Daily Sync](https://img.shields.io/badge/Daily%20Sync-10%3A00%20PM-blue?style=for-the-badge&logo=github)
@@ -20,14 +20,14 @@
 
 | Metric | Value |
 |---|---|
-| **Problems Pushed** | **4** / 106 |
-| **Difficulty Breakdown** | 🟢 Easy: **1** &nbsp;•&nbsp; 🟡 Medium: **2** &nbsp;•&nbsp; 🔴 Hard: **1** |
-| **Languages** | `python` (2), `cpp` (2) |
-| **Queue Remaining** | 102 solved problem(s) scheduled (1/day) |
+| **Problems Pushed** | **5** / 106 |
+| **Difficulty Breakdown** | 🟢 Easy: **2** &nbsp;•&nbsp; 🟡 Medium: **2** &nbsp;•&nbsp; 🔴 Hard: **1** |
+| **Languages** | `cpp` (3), `python` (2) |
+| **Queue Remaining** | 101 solved problem(s) scheduled (1/day) |
 
 ## 🏷️ Top Topics
 
-`Array` (2), `Hash Table` (2), `Binary Search` (1), `Divide and Conquer` (1), `Linked List` (1), `Math` (1), `Recursion` (1), `Sliding Window` (1)
+`Array` (2), `Hash Table` (2), `Math` (2), `Binary Search` (1), `Divide and Conquer` (1), `Linked List` (1), `Recursion` (1), `Sliding Window` (1)
 
 ## 🧩 Solutions
 
@@ -37,6 +37,7 @@
 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | 🟡 Medium | `Linked List`, `Math`, `Recursion` | `cpp` | [0002-add-two-numbers.cpp](solutions/0002-add-two-numbers.cpp) |
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | 🟡 Medium | `Hash Table`, `String`, `Sliding Window` | `cpp` | [0003-longest-substring-without-repeating-characters.cpp](solutions/0003-longest-substring-without-repeating-characters.cpp) |
 | 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | 🔴 Hard | `Array`, `Binary Search`, `Divide and Conquer` | `python` | [0004-median-of-two-sorted-arrays.py](solutions/0004-median-of-two-sorted-arrays.py) |
+| 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | 🟢 Easy | `Math` | `cpp` | [0009-palindrome-number.cpp](solutions/0009-palindrome-number.cpp) |
 
 ---
 
