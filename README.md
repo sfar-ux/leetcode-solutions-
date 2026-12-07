@@ -4,8 +4,8 @@
 
 **Clean, well-structured LeetCode solutions in Python, C++, and more — synced daily at 10:00 PM.**
 
-![Solved](https://img.shields.io/badge/LeetCode%20Pushed-6-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Easy](https://img.shields.io/badge/Easy-3-00B8A3?style=for-the-badge)
+![Solved](https://img.shields.io/badge/LeetCode%20Pushed-7-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
+![Easy](https://img.shields.io/badge/Easy-4-00B8A3?style=for-the-badge)
 ![Medium](https://img.shields.io/badge/Medium-2-FFC01E?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-1-FF375F?style=for-the-badge)
 ![Daily Sync](https://img.shields.io/badge/Daily%20Sync-10%3A00%20PM-blue?style=for-the-badge&logo=github)
@@ -20,14 +20,14 @@
 
 | Metric | Value |
 |---|---|
-| **Problems Pushed** | **6** / 106 |
-| **Difficulty Breakdown** | 🟢 Easy: **3** &nbsp;•&nbsp; 🟡 Medium: **2** &nbsp;•&nbsp; 🔴 Hard: **1** |
-| **Languages** | `cpp` (4), `python` (2) |
-| **Queue Remaining** | 100 solved problem(s) scheduled (1/day) |
+| **Problems Pushed** | **7** / 106 |
+| **Difficulty Breakdown** | 🟢 Easy: **4** &nbsp;•&nbsp; 🟡 Medium: **2** &nbsp;•&nbsp; 🔴 Hard: **1** |
+| **Languages** | `cpp` (5), `python` (2) |
+| **Queue Remaining** | 99 solved problem(s) scheduled (1/day) |
 
 ## 🏷️ Top Topics
 
-`Hash Table` (3), `Math` (3), `Array` (2), `String` (2), `Binary Search` (1), `Divide and Conquer` (1), `Linked List` (1), `Recursion` (1)
+`Array` (3), `Hash Table` (3), `Math` (3), `String` (3), `Binary Search` (1), `Divide and Conquer` (1), `Linked List` (1), `Recursion` (1)
 
 ## 🧩 Solutions
 
@@ -39,6 +39,7 @@
 | 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | 🔴 Hard | `Array`, `Binary Search`, `Divide and Conquer` | `python` | [0004-median-of-two-sorted-arrays.py](solutions/0004-median-of-two-sorted-arrays.py) |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | 🟢 Easy | `Math` | `cpp` | [0009-palindrome-number.cpp](solutions/0009-palindrome-number.cpp) |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | 🟢 Easy | `Hash Table`, `Math`, `String` | `cpp` | [0013-roman-to-integer.cpp](solutions/0013-roman-to-integer.cpp) |
+| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | 🟢 Easy | `Array`, `String`, `Trie` | `cpp` | [0014-longest-common-prefix.cpp](solutions/0014-longest-common-prefix.cpp) |
 
 ---
 
