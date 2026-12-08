@@ -4,8 +4,8 @@
 
 **Clean, well-structured LeetCode solutions in Python, C++, and more — synced daily at 10:00 PM.**
 
-![Solved](https://img.shields.io/badge/LeetCode%20Pushed-8-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Easy](https://img.shields.io/badge/Easy-4-00B8A3?style=for-the-badge)
+![Solved](https://img.shields.io/badge/LeetCode%20Pushed-9-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
+![Easy](https://img.shields.io/badge/Easy-5-00B8A3?style=for-the-badge)
 ![Medium](https://img.shields.io/badge/Medium-3-FFC01E?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-1-FF375F?style=for-the-badge)
 ![Daily Sync](https://img.shields.io/badge/Daily%20Sync-10%3A00%20PM-blue?style=for-the-badge&logo=github)
@@ -20,14 +20,14 @@
 
 | Metric | Value |
 |---|---|
-| **Problems Pushed** | **8** / 106 |
-| **Difficulty Breakdown** | 🟢 Easy: **4** &nbsp;•&nbsp; 🟡 Medium: **3** &nbsp;•&nbsp; 🔴 Hard: **1** |
-| **Languages** | `cpp` (6), `python` (2) |
-| **Queue Remaining** | 98 solved problem(s) scheduled (1/day) |
+| **Problems Pushed** | **9** / 106 |
+| **Difficulty Breakdown** | 🟢 Easy: **5** &nbsp;•&nbsp; 🟡 Medium: **3** &nbsp;•&nbsp; 🔴 Hard: **1** |
+| **Languages** | `cpp` (7), `python` (2) |
+| **Queue Remaining** | 97 solved problem(s) scheduled (1/day) |
 
 ## 🏷️ Top Topics
 
-`Array` (3), `Hash Table` (3), `Math` (3), `String` (3), `Linked List` (2), `Binary Search` (1), `Divide and Conquer` (1), `Recursion` (1)
+`String` (4), `Array` (3), `Hash Table` (3), `Math` (3), `Linked List` (2), `Binary Search` (1), `Bracket Sequences` (1), `Divide and Conquer` (1)
 
 ## 🧩 Solutions
 
@@ -41,6 +41,7 @@
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | 🟢 Easy | `Hash Table`, `Math`, `String` | `cpp` | [0013-roman-to-integer.cpp](solutions/0013-roman-to-integer.cpp) |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | 🟢 Easy | `Array`, `String`, `Trie` | `cpp` | [0014-longest-common-prefix.cpp](solutions/0014-longest-common-prefix.cpp) |
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | 🟡 Medium | `Linked List`, `Two Pointers` | `cpp` | [0019-remove-nth-node-from-end-of-list.cpp](solutions/0019-remove-nth-node-from-end-of-list.cpp) |
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | 🟢 Easy | `String`, `Stack`, `Bracket Sequences` | `cpp` | [0020-valid-parentheses.cpp](solutions/0020-valid-parentheses.cpp) |
 
 ---
 
