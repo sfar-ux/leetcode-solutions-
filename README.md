@@ -4,9 +4,9 @@
 
 **Clean, well-structured LeetCode solutions in Python, C++, and more — synced daily at 10:00 PM.**
 
-![Solved](https://img.shields.io/badge/LeetCode%20Pushed-10-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
+![Solved](https://img.shields.io/badge/LeetCode%20Pushed-11-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Easy](https://img.shields.io/badge/Easy-6-00B8A3?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-3-FFC01E?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-4-FFC01E?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-1-FF375F?style=for-the-badge)
 ![Daily Sync](https://img.shields.io/badge/Daily%20Sync-10%3A00%20PM-blue?style=for-the-badge&logo=github)
 
@@ -20,14 +20,14 @@
 
 | Metric | Value |
 |---|---|
-| **Problems Pushed** | **10** / 106 |
-| **Difficulty Breakdown** | 🟢 Easy: **6** &nbsp;•&nbsp; 🟡 Medium: **3** &nbsp;•&nbsp; 🔴 Hard: **1** |
-| **Languages** | `cpp` (8), `python` (2) |
-| **Queue Remaining** | 96 solved problem(s) scheduled (1/day) |
+| **Problems Pushed** | **11** / 106 |
+| **Difficulty Breakdown** | 🟢 Easy: **6** &nbsp;•&nbsp; 🟡 Medium: **4** &nbsp;•&nbsp; 🔴 Hard: **1** |
+| **Languages** | `cpp` (9), `python` (2) |
+| **Queue Remaining** | 95 solved problem(s) scheduled (1/day) |
 
 ## 🏷️ Top Topics
 
-`String` (4), `Array` (3), `Hash Table` (3), `Linked List` (3), `Math` (3), `Recursion` (2), `Binary Search` (1), `Bracket Sequences` (1)
+`Linked List` (4), `String` (4), `Array` (3), `Hash Table` (3), `Math` (3), `Recursion` (3), `Binary Search` (1), `Bracket Sequences` (1)
 
 ## 🧩 Solutions
 
@@ -43,6 +43,7 @@
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | 🟡 Medium | `Linked List`, `Two Pointers` | `cpp` | [0019-remove-nth-node-from-end-of-list.cpp](solutions/0019-remove-nth-node-from-end-of-list.cpp) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | 🟢 Easy | `String`, `Stack`, `Bracket Sequences` | `cpp` | [0020-valid-parentheses.cpp](solutions/0020-valid-parentheses.cpp) |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 🟢 Easy | `Linked List`, `Recursion` | `cpp` | [0021-merge-two-sorted-lists.cpp](solutions/0021-merge-two-sorted-lists.cpp) |
+| 24 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | 🟡 Medium | `Linked List`, `Recursion` | `cpp` | [0024-swap-nodes-in-pairs.cpp](solutions/0024-swap-nodes-in-pairs.cpp) |
 
 ---
 
